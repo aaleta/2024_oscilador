@@ -13,11 +13,7 @@ This repository contains exercises and exams from the 2024 *Computational Physic
 ---
 
 ## How to Use
-1. **Clone this repository**:
-   ```bash
-   git clone git@github.com:aaleta/2024_oscilador.git
-   cd 2024_oscilador
-   ```
+1. **Clone this repository**.
 
 2. **Check the problem statement** (`docs/enunciado.pdf`) to understand the task.
 The exercises are based on a simple **harmonic oscillator** simulation.
